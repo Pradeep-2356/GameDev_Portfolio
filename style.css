@@ -48,6 +48,14 @@ nav .logo {
   color: #f8500d;
 }
 
+.logo {
+  text-decoration: none;
+  color: #f8500d;
+}
+.logo:hover {
+  text-shadow: 0 0 10px #f8500d;
+}
+
 nav ul {
   list-style: none;
   display: flex;
@@ -74,7 +82,16 @@ nav ul li a:hover {
 
 .hero img {
   width: 400px;
-  border-radius: 20px;
+  border-radius: 50%;
+  transition: all 0.4s ease;
+}
+
+/* Hover Effect */
+.hero img:hover {
+  box-shadow: 0 0 25px #f8500d,
+              0 0 50px rgba(248, 80, 13, 0.6),
+              0 0 80px rgba(248, 80, 13, 0.4);
+  transform: scale(1.05);
 }
 
 .hero-text {
@@ -304,6 +321,23 @@ footer {
   height: 280px;
   border-radius: 16px;
   box-shadow: 0 0 12px rgba(0,0,0,0.4);
+}
+
+/* Common image hover effect (except hero) */
+.project-block img,
+#about .section-content img,
+.section-content img {
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.project-block img:hover,
+#about .section-content img:hover,
+.section-content img:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(248, 80, 13, 0.25),
+              0 0 20px rgba(248, 80, 13, 0.2);
 }
 
 .project-block .text {
